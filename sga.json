@@ -1,15 +1,15 @@
 {
   "units_only": false,
   "note": "Every roll is a multiple of the first stake. Dollar figures, when present, are what a run started with and what it is worth now. There is no book and no per-game stake in this file.",
-  "updated": "Nov 25, 2026, 1:58 AM EST",
-  "profit_usd": 42.71,
+  "updated": "Dec 3, 2026, 12:54 AM EST",
+  "profit_usd": 46.35,
   "runs": [
     {
       "run": 1,
       "status": "live",
       "started_with_usd": 30,
-      "worth_now_usd": 72.71,
-      "profit_usd": 42.71,
+      "worth_now_usd": 76.35,
+      "profit_usd": 46.35,
       "games": [
         {
           "date": "2026-10-25",
@@ -159,10 +159,10 @@
           "opponent": "vs MIN",
           "line": 20,
           "price": -2000,
-          "result": "Pending",
-          "points": null,
+          "result": "Win",
+          "points": 32,
           "roll_before": 2.4237,
-          "roll_after": 2.4237,
+          "roll_after": 2.545,
           "slip": null
         }
       ]

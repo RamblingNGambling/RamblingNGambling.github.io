@@ -1,6 +1,6 @@
 {
   "units_only": true,
-  "updated": "Nov 25, 2026, 1:58 AM EST",
+  "updated": "Dec 3, 2026, 12:54 AM EST",
   "line": 20,
   "runs": [
     {
@@ -168,14 +168,15 @@
           "o": "vs MIN",
           "l": 20,
           "p": -2000,
-          "r": "Pending",
+          "r": "Win",
           "f": 2.4237,
-          "x": 2.4237
+          "x": 2.545,
+          "s": 32
         }
       ],
       "usd": {
         "start": 30,
-        "bank": 72.71
+        "bank": 76.35
       }
     }
   ]
